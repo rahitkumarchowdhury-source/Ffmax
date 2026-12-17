@@ -1,0 +1,8 @@
+{
+  "name": "Free Fire India Headshot Assistant Panel",
+  "description": "Modern dark neon gaming sensitivity, drag training, crosshair customization dashboard and complete Kotlin Jetpack Compose Android project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
